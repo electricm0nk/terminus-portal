@@ -11,3 +11,4 @@ kind: Kustomization
 resources:
   - namespace.yaml
   - external-secret-ghcr.yaml
+  - certificate.yaml
